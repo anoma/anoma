@@ -132,6 +132,10 @@ To work with Docker images, do the following:
 Please read the [contributor's guide](./documentation/contributing.livemd) for in
 depth details about the codebase.
 
+## Related MCP resources
+
+- [DefiLlama TVL and Stablecoins MCP](https://mcpstamp.com/free-servers/defillama-tvl-stablecoins-mcp/) lets protocol teams and AI agents query live DeFi TVL, chain flows, and stablecoin supply with zero API key setup.
+
 ## Known Issues
 
 ### (Mix) Could not compile dependency :enacl
